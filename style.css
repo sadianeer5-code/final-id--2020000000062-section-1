@@ -1,0 +1,57 @@
+
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #f4f6f9;
+padding: 30px;
+}
+
+.container {
+max-width: 800px;
+margin: auto;
+background: white;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+text-align: center;
+margin-bottom: 20px;
+color: #333;
+}
+
+#todo-list {
+list-style: none;
+}
+
+#todo-list li {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 12px 15px;
+margin-bottom: 10px;
+border-radius: 6px;
+background: #f8f9fa;
+border-left: 5px solid #007bff;
+}
+
+#todo-list li.completed {
+border-left-color: #28a745;
+background: #eefaf1;
+}
+
+.status {
+font-size: 14px;
+font-weight: bold;
+}
+
+.completed .status {
+color: #28a745;
+}
